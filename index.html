@@ -1,0 +1,1719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metropolitan Design Studio | Award-Winning Interior Design & Architecture Firm in Noida Sector 41</title>
+    <meta name="description" content="Metropolitan Design Studio - Premier interior design and architecture firm in Noida since 2017. Specializing in corporate, hospitality, retail, and high-end residential interiors. Award-winning turnkey solutions across Delhi NCR.">
+    <meta name="keywords" content="interior design Noida, architecture firm Noida, Metropolitan Design Studio, corporate interiors Noida, hospitality design, retail interiors, residential design Sector 41, turnkey projects Delhi NCR, fit-out company">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@400;500;700&family=Antonio:wght@700&display=swap" rel="stylesheet">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Metropolitan Design Studio",
+      "image": "https://example.com/mds-logo.png",
+      "description": "Multi-disciplinary interior design and architecture practice specializing in corporate, hospitality, retail, and residential projects",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "J171, J Block, Sector 41",
+        "addressLocality": "Noida",
+        "addressRegion": "Uttar Pradesh",
+        "postalCode": "201303",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.5706",
+        "longitude": "77.3563"
+      },
+      "url": "https://metropolitandesignstudio.com",
+      "telephone": "+91-9911214082",
+      "priceRange": "₹₹₹",
+      "foundingDate": "2017",
+      "areaServed": ["Noida", "Delhi", "Gurugram", "Ghaziabad", "Greater Noida"],
+      "serviceType": ["Interior Design", "Architecture", "Corporate Interiors", "Hospitality Design", "Retail Interiors", "Residential Design", "Fit-out Services", "Turnkey Projects"]
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --black: #0d0d0d;
+            --dark: #1a1a1a;
+            --charcoal: #2a2a2a;
+            --grey: #3a3a3a;
+            --light-grey: #6a6a6a;
+            --lighter-grey: #9a9a9a;
+            --white: #fafafa;
+            --copper: #b87333;
+            --copper-light: #d4944a;
+            --copper-dark: #8b5a2b;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--black);
+            color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        /* Typography System */
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            line-height: 1.1;
+            font-weight: 700;
+        }
+        
+        .display-title {
+            font-family: 'Antonio', sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: -2px;
+        }
+        
+        /* Navigation - Split Layout */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(13, 13, 13, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--charcoal);
+            transition: all 0.3s ease;
+        }
+        
+        nav.scrolled {
+            background: rgba(13, 13, 13, 0.98);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.8);
+        }
+        
+        .nav-container {
+            max-width: 1600px;
+            margin: 0 auto;
+            padding: 0 60px;
+            display: grid;
+            grid-template-columns: 1fr auto 1fr;
+            align-items: center;
+            height: 90px;
+        }
+        
+        .logo {
+            font-family: 'Antonio', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: var(--copper);
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+        
+        .nav-menu {
+            display: flex;
+            gap: 50px;
+            list-style: none;
+            justify-content: center;
+        }
+        
+        .nav-menu a {
+            color: var(--white);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+        
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--copper);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-menu a:hover {
+            color: var(--copper);
+        }
+        
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+        
+        .nav-contact {
+            text-align: right;
+        }
+        
+        .nav-contact a {
+            color: var(--copper);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+        
+        .mobile-toggle {
+            display: none;
+        }
+        
+        /* Hero Section - Magazine Style */
+        .hero {
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            padding: 140px 60px 80px;
+            max-width: 1600px;
+            margin: 0 auto;
+            gap: 80px;
+        }
+        
+        .hero-content {
+            position: relative;
+        }
+        
+        .hero-label {
+            font-size: 12px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--copper);
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+        
+        .hero-title {
+            font-size: clamp(50px, 7vw, 110px);
+            line-height: 0.9;
+            margin-bottom: 40px;
+            font-weight: 900;
+        }
+        
+        .hero-title span {
+            display: block;
+            color: var(--copper);
+        }
+        
+        .hero-description {
+            font-size: 18px;
+            line-height: 1.8;
+            color: var(--lighter-grey);
+            max-width: 500px;
+            margin-bottom: 50px;
+        }
+        
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        
+        .stat-item {
+            border-left: 2px solid var(--copper);
+            padding-left: 20px;
+        }
+        
+        .stat-number {
+            font-family: 'Antonio', sans-serif;
+            font-size: 42px;
+            font-weight: 700;
+            color: var(--copper);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+        
+        .stat-label {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--light-grey);
+        }
+        
+        .hero-cta {
+            display: flex;
+            gap: 20px;
+        }
+        
+        .btn-primary {
+            padding: 20px 50px;
+            background: var(--copper);
+            color: var(--black);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+        
+        .btn-primary:hover {
+            background: var(--copper-light);
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            padding: 20px 50px;
+            background: transparent;
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border: 2px solid var(--white);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+        
+        .btn-secondary:hover {
+            background: var(--white);
+            color: var(--black);
+        }
+        
+        .hero-image {
+            position: relative;
+            height: 700px;
+        }
+        
+        .hero-image-main {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 90%;
+            height: 85%;
+            overflow: hidden;
+            border: 1px solid var(--charcoal);
+        }
+        
+        .hero-image-main img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(20%);
+        }
+        
+        .hero-image-accent {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50%;
+            height: 40%;
+            background: var(--copper);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .hero-image-accent h3 {
+            font-size: 48px;
+            font-family: 'Antonio', sans-serif;
+            color: var(--black);
+            margin-bottom: 10px;
+        }
+        
+        .hero-image-accent p {
+            font-size: 13px;
+            color: var(--black);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        /* Services Section - Grid Layout */
+        .services {
+            padding: 120px 60px;
+            background: var(--dark);
+            border-top: 1px solid var(--charcoal);
+        }
+        
+        .section-header {
+            max-width: 1600px;
+            margin: 0 auto 80px;
+            text-align: center;
+        }
+        
+        .section-label {
+            font-size: 12px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--copper);
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .section-title {
+            font-size: clamp(40px, 5vw, 72px);
+            margin-bottom: 30px;
+        }
+        
+        .section-description {
+            font-size: 18px;
+            color: var(--lighter-grey);
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+        
+        .services-grid {
+            max-width: 1600px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2px;
+            background: var(--charcoal);
+            border: 1px solid var(--charcoal);
+        }
+        
+        .service-card {
+            background: var(--black);
+            padding: 60px 40px;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 0;
+            background: var(--copper);
+            transition: height 0.4s ease;
+            z-index: 0;
+        }
+        
+        .service-card:hover::before {
+            height: 100%;
+        }
+        
+        .service-card > * {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .service-number {
+            font-family: 'Antonio', sans-serif;
+            font-size: 18px;
+            color: var(--copper);
+            margin-bottom: 25px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            transition: color 0.4s ease;
+        }
+        
+        .service-card:hover .service-number {
+            color: var(--black);
+        }
+        
+        .service-card h3 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            transition: color 0.4s ease;
+        }
+        
+        .service-card:hover h3 {
+            color: var(--black);
+        }
+        
+        .service-card p {
+            font-size: 15px;
+            line-height: 1.7;
+            color: var(--lighter-grey);
+            transition: color 0.4s ease;
+        }
+        
+        .service-card:hover p {
+            color: var(--black);
+        }
+        
+        /* About Section - Two Column Editorial */
+        .about {
+            padding: 120px 60px;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+        
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 100px;
+            align-items: start;
+        }
+        
+        .about-content h2 {
+            font-size: clamp(40px, 5vw, 64px);
+            margin-bottom: 40px;
+            line-height: 1.1;
+        }
+        
+        .about-content h2 span {
+            color: var(--copper);
+        }
+        
+        .about-text {
+            font-size: 17px;
+            line-height: 1.9;
+            color: var(--lighter-grey);
+            margin-bottom: 30px;
+        }
+        
+        .about-features {
+            margin-top: 50px;
+            display: grid;
+            gap: 30px;
+        }
+        
+        .feature-item {
+            display: flex;
+            gap: 20px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--charcoal);
+        }
+        
+        .feature-icon {
+            font-size: 32px;
+            color: var(--copper);
+            width: 50px;
+            flex-shrink: 0;
+        }
+        
+        .feature-content h4 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .feature-content p {
+            font-size: 15px;
+            color: var(--light-grey);
+            line-height: 1.7;
+        }
+        
+        .about-image-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .about-image {
+            position: relative;
+            overflow: hidden;
+            border: 1px solid var(--charcoal);
+        }
+        
+        .about-image:first-child {
+            grid-column: 1 / -1;
+            height: 400px;
+        }
+        
+        .about-image:nth-child(2),
+        .about-image:nth-child(3) {
+            height: 300px;
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(30%);
+            transition: transform 0.6s ease;
+        }
+        
+        .about-image:hover img {
+            transform: scale(1.05);
+        }
+        
+        /* Gallery Section - Masonry Style */
+        .gallery {
+            padding: 120px 60px;
+            background: var(--dark);
+            border-top: 1px solid var(--charcoal);
+        }
+        
+        .gallery-grid {
+            max-width: 1600px;
+            margin: 80px auto 0;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+        
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            border: 1px solid var(--charcoal);
+            aspect-ratio: 1;
+        }
+        
+        .gallery-item:nth-child(1) {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+        
+        .gallery-item:nth-child(5) {
+            grid-column: span 2;
+        }
+        
+        .gallery-item:nth-child(8) {
+            grid-row: span 2;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(50%);
+            transition: all 0.5s ease;
+        }
+        
+        .gallery-item:hover img {
+            filter: grayscale(0%);
+            transform: scale(1.1);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(13,13,13,0.95), transparent);
+            padding: 30px;
+            transform: translateY(100%);
+            transition: transform 0.4s ease;
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            transform: translateY(0);
+        }
+        
+        .gallery-title {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        
+        .gallery-category {
+            font-size: 12px;
+            color: var(--copper);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* Testimonials Section */
+        .testimonials {
+            padding: 120px 60px;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+        
+        .testimonials-grid {
+            margin-top: 80px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+        
+        .testimonial-card {
+            background: var(--dark);
+            border: 1px solid var(--charcoal);
+            padding: 50px 45px;
+            position: relative;
+        }
+        
+        .testimonial-quote {
+            font-size: 80px;
+            color: var(--copper);
+            opacity: 0.3;
+            line-height: 1;
+            position: absolute;
+            top: 30px;
+            left: 30px;
+        }
+        
+        .testimonial-text {
+            font-size: 18px;
+            line-height: 1.8;
+            color: var(--lighter-grey);
+            margin-bottom: 35px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            background: var(--copper);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 20px;
+            color: var(--black);
+        }
+        
+        .author-info h4 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        
+        .author-info p {
+            font-size: 13px;
+            color: var(--light-grey);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* FAQ Section */
+        .faq {
+            padding: 120px 60px;
+            background: var(--dark);
+            border-top: 1px solid var(--charcoal);
+        }
+        
+        .faq-container {
+            max-width: 1000px;
+            margin: 80px auto 0;
+        }
+        
+        .faq-item {
+            border-bottom: 1px solid var(--charcoal);
+            padding: 35px 0;
+        }
+        
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            gap: 30px;
+        }
+        
+        .faq-question h3 {
+            font-size: 22px;
+            font-weight: 700;
+            transition: color 0.3s ease;
+        }
+        
+        .faq-item:hover .faq-question h3 {
+            color: var(--copper);
+        }
+        
+        .faq-icon {
+            font-size: 28px;
+            color: var(--copper);
+            transition: transform 0.3s ease;
+            flex-shrink: 0;
+        }
+        
+        .faq-item.active .faq-icon {
+            transform: rotate(45deg);
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+        }
+        
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding-top: 25px;
+        }
+        
+        .faq-answer p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: var(--light-grey);
+        }
+        
+        /* Contact Section */
+        .contact {
+            padding: 120px 60px;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+        
+        .contact-grid {
+            margin-top: 80px;
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 80px;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+        
+        .info-item {
+            padding-bottom: 40px;
+            border-bottom: 1px solid var(--charcoal);
+        }
+        
+        .info-item:last-child {
+            border-bottom: none;
+        }
+        
+        .info-label {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--copper);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .info-value {
+            font-size: 18px;
+            line-height: 1.7;
+            color: var(--white);
+        }
+        
+        .info-value a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        .info-value a:hover {
+            color: var(--copper);
+        }
+        
+        .contact-form {
+            background: var(--dark);
+            border: 1px solid var(--charcoal);
+            padding: 60px;
+        }
+        
+        .form-group {
+            margin-bottom: 30px;
+        }
+        
+        .form-group label {
+            display: block;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            color: var(--copper);
+            font-weight: 700;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 18px 20px;
+            background: var(--black);
+            border: 1px solid var(--charcoal);
+            color: var(--white);
+            font-family: 'DM Sans', sans-serif;
+            font-size: 15px;
+            transition: border-color 0.3s ease;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--copper);
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+        
+        .form-submit {
+            width: 100%;
+            padding: 20px;
+            background: var(--copper);
+            color: var(--black);
+            border: none;
+            font-weight: 700;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        
+        .form-submit:hover {
+            background: var(--copper-light);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            border-top: 1px solid var(--charcoal);
+            padding: 80px 60px 40px;
+        }
+        
+        .footer-content {
+            max-width: 1600px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 80px;
+            margin-bottom: 60px;
+        }
+        
+        .footer-about h3 {
+            font-family: 'Antonio', sans-serif;
+            font-size: 24px;
+            color: var(--copper);
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+        
+        .footer-about p {
+            font-size: 15px;
+            color: var(--light-grey);
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            border: 1px solid var(--charcoal);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            color: var(--white);
+            transition: all 0.3s ease;
+            font-size: 18px;
+        }
+        
+        .social-links a:hover {
+            background: var(--copper);
+            color: var(--black);
+            border-color: var(--copper);
+        }
+        
+        .footer-links h4 {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+        
+        .footer-links a {
+            color: var(--light-grey);
+            text-decoration: none;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: var(--copper);
+        }
+        
+        .footer-bottom {
+            max-width: 1600px;
+            margin: 0 auto;
+            padding-top: 40px;
+            border-top: 1px solid var(--charcoal);
+            text-align: center;
+        }
+        
+        .footer-bottom p {
+            color: var(--light-grey);
+            font-size: 13px;
+        }
+        
+        /* WhatsApp Button */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            width: 65px;
+            height: 65px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.4);
+            z-index: 999;
+            text-decoration: none;
+            transition: transform 0.3s ease;
+        }
+        
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+        }
+        
+        .whatsapp-btn svg {
+            width: 35px;
+            height: 35px;
+            fill: white;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .nav-container {
+                grid-template-columns: auto 1fr;
+                padding: 0 40px;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 350px;
+                height: 100vh;
+                background: var(--dark);
+                flex-direction: column;
+                justify-content: center;
+                align-items: flex-start;
+                padding: 60px;
+                gap: 30px;
+                transition: right 0.4s ease;
+                z-index: 1001;
+            }
+            
+            .nav-menu.active {
+                right: 0;
+            }
+            
+            .nav-contact {
+                display: none;
+            }
+            
+            .mobile-toggle {
+                display: flex;
+                flex-direction: column;
+                gap: 6px;
+                cursor: pointer;
+                justify-self: end;
+            }
+            
+            .mobile-toggle span {
+                width: 28px;
+                height: 2px;
+                background: var(--copper);
+                transition: all 0.3s ease;
+            }
+            
+            .hero {
+                grid-template-columns: 1fr;
+                gap: 60px;
+            }
+            
+            .hero-image {
+                height: 500px;
+            }
+            
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .about-grid {
+                grid-template-columns: 1fr;
+                gap: 60px;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 60px;
+            }
+            
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 50px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero,
+            .services,
+            .about,
+            .gallery,
+            .testimonials,
+            .faq,
+            .contact,
+            footer {
+                padding-left: 30px;
+                padding-right: 30px;
+            }
+            
+            .nav-container {
+                padding: 0 30px;
+                height: 70px;
+            }
+            
+            .hero {
+                padding-top: 110px;
+            }
+            
+            .hero-title {
+                font-size: 48px;
+            }
+            
+            .hero-stats {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .gallery-item:nth-child(1),
+            .gallery-item:nth-child(5),
+            .gallery-item:nth-child(8) {
+                grid-column: span 1;
+                grid-row: span 1;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-form {
+                padding: 40px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">MDS</a>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#gallery">Portfolio</a></li>
+                <li><a href="#testimonials">Clients</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-contact">
+                <a href="tel:+919911214082">+91 9911214082</a>
+            </div>
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-label">Est. 2017 — Noida, India</div>
+            <h1 class="hero-title">
+                METROPOLITAN<br>
+                <span>DESIGN STUDIO</span>
+            </h1>
+            <p class="hero-description">
+                A multi-disciplinary practice seamlessly weaving interior and exterior spaces. From visionary architectural concepts to the finest furniture details, we craft environments that inspire and endure.
+            </p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">6+</div>
+                    <div class="stat-label">Years Excellence</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">200+</div>
+                    <div class="stat-label">Projects Delivered</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Client Satisfaction</div>
+                </div>
+            </div>
+            <div class="hero-cta">
+                <a href="#contact" class="btn-primary">Start Project</a>
+                <a href="#gallery" class="btn-secondary">View Work</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-image-main">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&h=1000&fit=crop" alt="Interior Design Portfolio" loading="lazy">
+            </div>
+            <div class="hero-image-accent">
+                <h3>2017</h3>
+                <p>Founded in Delhi NCR</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="section-header">
+            <div class="section-label">What We Do</div>
+            <h2 class="section-title">Comprehensive Design Solutions</h2>
+            <p class="section-description">
+                From concept to execution, we deliver exceptional interior design and fit-out services across corporate, hospitality, retail, and residential sectors throughout Delhi NCR.
+            </p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-number">01</div>
+                <h3>Corporate Interiors</h3>
+                <p>Transform your workspace with innovative corporate interior design that enhances productivity, reflects brand identity, and creates inspiring work environments for modern businesses.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-number">02</div>
+                <h3>Hospitality Design</h3>
+                <p>Create unforgettable guest experiences with our specialized hospitality interior design. From boutique hotels to restaurants, we craft spaces that captivate and comfort.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-number">03</div>
+                <h3>Retail Interiors</h3>
+                <p>Elevate your retail brand with strategic interior design that maximizes customer engagement, optimizes product display, and drives sales through thoughtful spatial planning.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-number">04</div>
+                <h3>Residential Design</h3>
+                <p>Experience luxury living with our high-end residential interior design services. We create personalized homes that reflect your lifestyle, taste, and aspirations.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-number">05</div>
+                <h3>Fit-out Services</h3>
+                <p>Complete fit-out solutions from shell to handover. We manage all aspects of construction, coordination, and installation with meticulous attention to quality and timelines.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-number">06</div>
+                <h3>Turnkey Projects</h3>
+                <p>End-to-end project management for hassle-free execution. From initial design through final installation, we deliver complete turnkey solutions on time and within budget.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-grid">
+            <div class="about-content">
+                <h2>Designing Spaces, <span>Crafting Experiences</span></h2>
+                <p class="about-text">
+                    Metropolitan Design Studio is a Delhi NCR-based interior and fit-out company established in 2017, located in the heart of Noida's Sector 41. Our practice represents the convergence of architectural vision and interior design excellence.
+                </p>
+                <p class="about-text">
+                    Over six transformative years, we've built a reputation for delivering innovative design solutions across diverse sectors. From corporate headquarters to luxury residences, from departmental stores to boutique hospitality projects, our portfolio showcases our versatility and commitment to design excellence.
+                </p>
+                <p class="about-text">
+                    Our approach is both holistic and detail-oriented. We believe great design seamlessly integrates large architectural concepts with the smallest furniture details, creating cohesive environments that function beautifully and inspire daily.
+                </p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">●</div>
+                        <div class="feature-content">
+                            <h4>Multi-Disciplinary Expertise</h4>
+                            <p>Our team brings together architects, interior designers, and project managers to deliver comprehensive design solutions.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">●</div>
+                        <div class="feature-content">
+                            <h4>Client-Centric Approach</h4>
+                            <p>Every project is tailored to client needs, ensuring satisfaction through transparent communication and collaborative design.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">●</div>
+                        <div class="feature-content">
+                            <h4>Quality Execution</h4>
+                            <p>From concept to completion, we maintain rigorous quality standards and deliver projects on time and within budget.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image-grid">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&h=600&fit=crop" alt="Office Design" loading="lazy">
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500&h=500&fit=crop" alt="Interior Detail" loading="lazy">
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=500&h=500&fit=crop" alt="Modern Space" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="section-header">
+            <div class="section-label">Portfolio</div>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-description">
+                Explore our diverse portfolio of completed projects showcasing our design philosophy and execution excellence across multiple sectors.
+            </p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&h=800&fit=crop" alt="Project 1" loading="lazy">
+                <div class="gallery-overlay">
+                    <div class="gallery-title">Modern Villa</div>
+                    <div class="gallery-category">Residential</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=400&h=400&fit=crop" alt="Project 2" loading="lazy">
+                <div class="gallery-overlay">
+                    <div class="gallery-title">Tech Office</div>
+                    <div class="gallery-category">Corporate</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&h=400&fit=crop" alt="Project 3" loading="lazy">
+                <div class="gallery-overlay">
+                    <div class="gallery-title">Luxury Apartment</div>
+                    <div class="gallery-category">Residential</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&h=400&fit=crop" alt="Project 4" loading="lazy">
+                <div class="gallery-overlay">
+                    <div class="gallery-title">Boutique Restaurant</div>
+                    <div class="gallery-category">Hospitality</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800&h=400&fit=crop" alt="Project 5" loading="lazy">
+                <div class="gallery-overlay">
+                    <div class="gallery-title">Contemporary Home</div>
+                    <div class="gallery-category">Residential</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=400&h=400&fit=crop" alt="Project 6" loading="lazy">
+                <div class="gallery-overlay">
+                    <div class="gallery-title">Retail Store</div>
+                    <div class="gallery-category">Retail</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=400&h=400&fit=crop" alt="Project 7" loading="lazy">
+                <div class="gallery-overlay">
+                    <div class="gallery-title">Executive Office</div>
+                    <div class="gallery-category">Corporate</div>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=400&h=800&fit=crop" alt="Project 8" loading="lazy">
+                <div class="gallery-overlay">
+                    <div class="gallery-title">Penthouse Suite</div>
+                    <div class="gallery-category">Residential</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="section-header">
+            <div class="section-label">Client Feedback</div>
+            <h2 class="section-title">What Our Clients Say</h2>
+            <p class="section-description">
+                Our commitment to excellence is reflected in the satisfaction of our clients across diverse projects and sectors.
+            </p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">
+                    Metropolitan Design Studio transformed our corporate office beyond expectations. Their attention to detail and understanding of our brand identity resulted in a space that truly inspires our team daily.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">RK</div>
+                    <div class="author-info">
+                        <h4>Rajesh Kumar</h4>
+                        <p>CEO, Tech Solutions</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">
+                    The team's professionalism and creative vision were outstanding. They delivered our hospitality project on time and exceeded every quality benchmark. Highly recommended for luxury projects.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">SM</div>
+                    <div class="author-info">
+                        <h4>Simran Mehra</h4>
+                        <p>Owner, Boutique Hotels</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">
+                    Working with MDS was a pleasure from start to finish. They understood our retail requirements perfectly and created a store design that has significantly improved customer engagement and sales.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">AS</div>
+                    <div class="author-info">
+                        <h4>Amit Sharma</h4>
+                        <p>Retail Director</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-quote">"</div>
+                <p class="testimonial-text">
+                    Our home renovation was handled with exceptional care and expertise. Metropolitan Design Studio brought fresh ideas while respecting our personal style. The result is a home we absolutely love.
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">PG</div>
+                    <div class="author-info">
+                        <h4>Priya Gupta</h4>
+                        <p>Homeowner, Noida</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq">
+        <div class="section-header">
+            <div class="section-label">Common Questions</div>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-description">
+                Find answers to common questions about our services, process, and approach to interior design and architecture.
+            </p>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What services does Metropolitan Design Studio offer?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>We offer comprehensive interior design and fit-out services including corporate interiors, hospitality design, retail interiors, high-end residential design, complete fit-out services, and turnkey project management. Our expertise spans from initial concept and 3D visualization to final execution and handover.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What is your typical project timeline?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Project timelines vary based on scope and complexity. A typical residential project takes 2-4 months, while commercial projects range from 3-6 months. We provide detailed timelines during initial consultation and maintain transparent communication throughout the project lifecycle.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Do you work outside Noida and Delhi NCR?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>While we're based in Noida Sector 41, we regularly undertake projects across Delhi NCR including Delhi, Gurugram, Ghaziabad, and Greater Noida. We also accept select projects in other major Indian cities. Contact us to discuss your location-specific requirements.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>What is your design process?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Our process begins with in-depth consultation to understand your vision, requirements, and budget. We then develop concept designs with 3D visualizations for your approval. Once finalized, we manage procurement, coordinate with contractors, oversee installation, and ensure quality at every stage until project completion.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Do you provide 3D visualizations before starting work?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, we create detailed 3D renderings and visualizations of your space before any construction begins. This allows you to see exactly how the finished project will look and make any desired changes to the design before implementation starts.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>How do you ensure project quality and timelines?</h3>
+                    <span class="faq-icon">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>We maintain rigorous quality control through regular site inspections, vetted vendor networks, and experienced project managers. Our turnkey approach allows us to coordinate all aspects seamlessly, ensuring both quality standards and timeline commitments are met consistently.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <div class="section-label">Get In Touch</div>
+            <h2 class="section-title">Start Your Design Journey</h2>
+            <p class="section-description">
+                Ready to transform your space? Contact us today for a consultation and let's discuss how we can bring your vision to life.
+            </p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="info-item">
+                    <div class="info-label">Address</div>
+                    <div class="info-value">
+                        J171, J Block, Sector 41<br>
+                        Noida, Uttar Pradesh 201303<br>
+                        India
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Phone</div>
+                    <div class="info-value">
+                        <a href="tel:+919911214082">+91 9911214082</a>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Email</div>
+                    <div class="info-value">
+                        <a href="mailto:info@mds-architecture.com">info@mds-architecture.com</a><br>
+                        <a href="mailto:projects@mds-architecture.com">projects@mds-architecture.com</a>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-label">Business Hours</div>
+                    <div class="info-value">
+                        Monday - Saturday: 10:00 AM - 7:00 PM<br>
+                        Sunday: By Appointment Only
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Project Type</label>
+                        <input type="text" id="service" name="service" placeholder="e.g., Corporate Interior Design">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Project Details</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-about">
+                <h3>MDS</h3>
+                <p>
+                    Metropolitan Design Studio — A multi-disciplinary practice creating exceptional interior and architectural solutions across Delhi NCR since 2017.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Instagram">i</a>
+                    <a href="#" aria-label="LinkedIn">in</a>
+                    <a href="#" aria-label="Pinterest">P</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Corporate Interiors</a></li>
+                    <li><a href="#services">Hospitality Design</a></li>
+                    <li><a href="#services">Retail Interiors</a></li>
+                    <li><a href="#services">Residential Design</a></li>
+                    <li><a href="#services">Turnkey Projects</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#gallery">Portfolio</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="tel:+919911214082">+91 9911214082</a></li>
+                    <li><a href="mailto:info@mds-architecture.com">Email Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Metropolitan Design Studio. All Rights Reserved. Designed with Excellence.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919911214082" class="whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 32 32">
+            <path d="M16 0c-8.837 0-16 7.163-16 16 0 2.825 0.737 5.607 2.137 8.048l-2.137 7.952 7.933-2.127c2.42 1.37 5.173 2.127 8.067 2.127 8.837 0 16-7.163 16-16s-7.163-16-16-16zM16 29.467c-2.482 0-4.908-0.646-7.07-1.87l-0.507-0.292-5.247 1.407 1.417-5.267-0.317-0.524c-1.318-2.163-2.013-4.651-2.013-7.187 0-7.51 6.11-13.62 13.62-13.62s13.62 6.11 13.62 13.62-6.093 13.733-13.503 13.733zM21.52 18.8c-0.397-0.2-2.357-1.163-2.72-1.297s-0.63-0.2-0.897 0.2c-0.267 0.397-1.03 1.297-1.263 1.563s-0.463 0.297-0.86 0.1c-0.397-0.2-1.677-0.618-3.193-1.97-1.18-1.053-1.977-2.35-2.21-2.747s-0.023-0.612 0.173-0.808c0.18-0.18 0.397-0.463 0.597-0.697 0.2-0.233 0.267-0.397 0.397-0.663 0.133-0.267 0.067-0.497-0.033-0.697s-0.897-2.163-1.23-2.957c-0.323-0.775-0.655-0.67-0.897-0.683-0.23-0.012-0.497-0.015-0.763-0.015s-0.697 0.1-1.063 0.497c-0.367 0.397-1.397 1.363-1.397 3.327s1.43 3.86 1.63 4.127c0.2 0.267 2.818 4.304 6.827 6.037 0.953 0.412 1.697 0.658 2.277 0.842 0.96 0.304 1.835 0.261 2.527 0.158 0.771-0.115 2.357-0.964 2.69-1.897s0.333-1.73 0.233-1.897c-0.1-0.167-0.367-0.267-0.763-0.467z"/>
+        </svg>
+    </a>
+
+    <script>
+        // Mobile Navigation Toggle
+        const mobileToggle = document.querySelector('.mobile-toggle');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        mobileToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close menu when clicking a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+        
+        // Sticky Navigation
+        const navbar = document.getElementById('navbar');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+        
+        // FAQ Accordion
+        const faqItems = document.querySelectorAll('.faq-item');
+        
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                
+                faqItems.forEach(faq => faq.classList.remove('active'));
+                
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+        
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offset = 90;
+                    const targetPosition = target.offsetTop - offset;
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Form Submission
+        const contactForm = document.getElementById('contactForm');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            const formData = new FormData(contactForm);
+            const data = Object.fromEntries(formData);
+            
+            console.log('Form submitted:', data);
+            
+            alert('Thank you for your message! We will get back to you within 24 hours.');
+            
+            contactForm.reset();
+        });
+        
+        // Intersection Observer for Scroll Animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        document.querySelectorAll('.service-card, .gallery-item, .testimonial-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
